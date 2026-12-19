@@ -2,37 +2,25 @@
 
 <br>
 
-<div align="center">
-  <h2>The city I built this year</h2>
-  <p><strong>352 contributions</strong> as a 3D skyline. Every building is a day, taller means more commits.</p>
-</div>
+![The city I built this year](./h-city.svg)
 
 ![Contribution City](./city.svg)
 
 <br>
 
-<div align="center">
-  <h2>Population</h2>
-  <p>The census in numbers</p>
-</div>
+![Population](./h-population.svg)
 
 ![Profile Signal](./population.svg)
 
 <br>
 
-<div align="center">
-  <h2>Landmarks</h2>
-  <p>The buildings worth visiting</p>
-</div>
+![Landmarks](./h-landmarks.svg)
 
 ![Projects](./landmarks.svg)
 
 <br>
 
-<div align="center">
-  <h2>Visit</h2>
-  <p>Come say hi</p>
-</div>
+![Visit](./h-visit.svg)
 
 <div align="center">
 
