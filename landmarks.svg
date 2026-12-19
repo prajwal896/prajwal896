@@ -7,7 +7,7 @@
 <circle cx="558" cy="105" r="5" fill="#134e4a"/>
 <text x="66" y="170" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="700" fill="#f8fafc" text-anchor="start">SignSpeak_</text>
 <text x="66" y="204" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">AI sign language assistant.</text>
-<text x="66" y="230" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Camera reads hand signs, speaks them aloud.</text>
+<text x="66" y="230" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Reads signs, speaks aloud.</text>
 <rect x="66" y="254" width="70" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="101.0" y="273" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Python</text><rect x="146" y="254" width="38" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="165.0" y="273" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">AI</text><rect x="194" y="254" width="126" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="257.0" y="273" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Accessibility</text>
 <text x="66" y="306" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">★ 0 · updated recently</text>
 <circle cx="512" cy="214" r="40" fill="none" stroke="#134e4a" stroke-width="6"/>
@@ -19,7 +19,7 @@
 <circle cx="1133" cy="105" r="5" fill="#134e4a"/>
 <text x="641" y="170" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="700" fill="#f8fafc" text-anchor="start">Insights AI_</text>
 <text x="641" y="204" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">AI research copilot.</text>
-<text x="641" y="230" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Researches sources, returns cited insights.</text>
+<text x="641" y="230" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Cited research insights.</text>
 <rect x="641" y="254" width="102" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="692.0" y="273" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">TypeScript</text><rect x="753" y="254" width="78" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="792.0" y="273" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Next.js</text><rect x="841" y="254" width="46" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="864.0" y="273" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">LLM</text>
 <text x="641" y="306" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">★ 0 · updated recently</text>
 <circle cx="1087" cy="214" r="40" fill="none" stroke="#134e4a" stroke-width="6"/>
@@ -31,7 +31,7 @@
 <circle cx="558" cy="367" r="5" fill="#134e4a"/>
 <text x="66" y="432" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="700" fill="#f8fafc" text-anchor="start">Safety Walk_</text>
 <text x="66" y="466" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Safer routes for walking.</text>
-<text x="66" y="492" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Live alerts and safer path suggestions.</text>
+<text x="66" y="492" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Alerts and safer paths.</text>
 <rect x="66" y="516" width="62" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="97.0" y="535" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">React</text><rect x="138" y="516" width="54" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="165.0" y="535" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Maps</text><rect x="202" y="516" width="70" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="237.0" y="535" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Safety</text>
 <text x="66" y="568" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">★ 0 · updated recently</text>
 <circle cx="512" cy="476" r="40" fill="none" stroke="#134e4a" stroke-width="6"/>
@@ -43,7 +43,7 @@
 <circle cx="1133" cy="367" r="5" fill="#134e4a"/>
 <text x="641" y="432" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="25" font-weight="700" fill="#f8fafc" text-anchor="start">FlyBase_</text>
 <text x="641" y="466" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Hackathon build for FlytBase.</text>
-<text x="641" y="492" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Drone workflow prototype from the event.</text>
+<text x="641" y="492" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start">Drone workflow prototype.</text>
 <rect x="641" y="516" width="70" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="676.0" y="535" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Python</text><rect x="721" y="516" width="94" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="768.0" y="535" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">Hackathon</text><rect x="825" y="516" width="46" height="28" rx="14" fill="none" stroke="#0f766e"/><text x="848.0" y="535" text-anchor="middle" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#5eead4">API</text>
 <text x="641" y="568" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" font-weight="400" fill="#64748b" text-anchor="start">★ 0 · updated recently</text>
 <circle cx="1087" cy="476" r="40" fill="none" stroke="#134e4a" stroke-width="6"/>
