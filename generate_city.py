@@ -3,10 +3,10 @@ import urllib.request
 import os
 token=os.environ.get('GITHUB_TOKEN')
 if token:
-    q='query{viewer{contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}'
+    q='query{user(login:"prajwal896"){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}'
     req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':q}).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'})
-    cal=json.load(urllib.request.urlopen(req))['data']['viewer']['contributionsCollection']['contributionCalendar']
-    contribs=[{'date':d['date'],'count':d['contributionCount']} for w in cal['weeks'] for d in w['contributionDays']]; total=cal['totalContributions']
+    cal=json.load(urllib.request.urlopen(req))['data']['user']['contributionsCollection']['contributionCalendar']
+    contribs=[{'date':d['date'],'count':d['contributionCount'],'level':min(4,(d['contributionCount']+2)//3)} for w in cal['weeks'] for d in w['contributionDays']]; total=cal['totalContributions']
 else:
     d=json.load(urllib.request.urlopen('https://github-contributions-api.jogruber.de/v4/prajwal896?y=last')); contribs=d['contributions']; total=d['total']['lastYear']
 active=sum(1 for c in contribs if c['count']>0); busiest=max(c['count'] for c in contribs)
