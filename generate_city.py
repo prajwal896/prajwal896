@@ -1,9 +1,17 @@
 import json
 import urllib.request
-d=json.load(urllib.request.urlopen('https://github-contributions-api.jogruber.de/v4/prajwal896?y=last')); contribs=d['contributions']; total=d['total']['lastYear']
+import os
+token=os.environ.get('GITHUB_TOKEN')
+if token:
+    q='query{viewer{contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}'
+    req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':q}).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'})
+    cal=json.load(urllib.request.urlopen(req))['data']['viewer']['contributionsCollection']['contributionCalendar']
+    contribs=[{'date':d['date'],'count':d['contributionCount']} for w in cal['weeks'] for d in w['contributionDays']]; total=cal['totalContributions']
+else:
+    d=json.load(urllib.request.urlopen('https://github-contributions-api.jogruber.de/v4/prajwal896?y=last')); contribs=d['contributions']; total=d['total']['lastYear']
 active=sum(1 for c in contribs if c['count']>0); busiest=max(c['count'] for c in contribs)
 weeks=[contribs[i:i+7] for i in range(0,len(contribs),7)]
-tw,th=26,13; ox,oy=360,80
+tw,th=30,15; ox,oy=300,60
 def iso(x,y,z=0): return (ox+(x-y)*tw/2, oy+(x+y)*th/2-z)
 top=['#134e4a','#0f766e','#14b8a6','#2dd4bf','#5eead4']
 left=['#0b3532','#0b4f4a','#0f766e','#14b8a6','#2dd4bf']
