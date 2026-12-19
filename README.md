@@ -64,7 +64,7 @@ I build voice agents, AI automations, and full-stack products that solve real bu
 
 <div align="center">
 
-![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=prajwal896&theme=github-compact&hide_border=true&area=true)
+![Contribution activity graph](https://ghchart.rshah.org/238636/prajwal896)
 
 ![GitHub streak](https://streak-stats.demolab.com?user=prajwal896&theme=github-dark-blue&hide_border=true)
 
