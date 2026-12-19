@@ -1,45 +1,81 @@
-# Hi, I'm Prajwal Adaki 👋
+<div align="center">
 
-**BCA student · Founder & CTO of Genesis (AI automation agency) · Pune, India**
+# Prajwal Adaki
 
-I build voice agents, AI automations and full-stack MERN apps that solve real problems — from an AI receptionist that answers real business calls to assistive tech for hospital patients.
+### Full Stack Developer · AI Automation · Voice AI
 
-## 🚀 What I build
+**BCA student · Founder & CTO, Genesis · Pune, India**
 
-- **Voice AI agents** — AI receptionists and support agents that talk to real customers (Retell AI, Twilio, Sarvam AI, n8n)
-- **AI automations** — n8n workflows, webhooks and LLM pipelines that take manual work off a business's plate
-- **Full-stack apps** — MERN / Next.js products, dashboards and hackathon builds
+I build voice agents, AI automations, and full-stack products that solve real business problems — from an AI receptionist that answers real business calls to assistive technology and live client websites.
 
-## 🛠️ Tech stack
+[![GitHub](https://img.shields.io/badge/GitHub-prajwal896-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prajwal896)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prajwal%20Adaki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prajwaladaki)
+[![Genesis on LinkedIn](https://img.shields.io/badge/LinkedIn-Genesis%20Digital-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/genisis-digital/)
+[![Instagram](https://img.shields.io/badge/Instagram-prxwlll-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/prxwlll)
 
-**Languages:** TypeScript, JavaScript, Python, Java, Kotlin, Dart, HTML, CSS
-**Frontend:** React, Next.js, Vite, Tailwind CSS, Flutter
-**Backend:** Node.js, Express, MongoDB, Supabase
-**AI & automation:** n8n, OpenAI, Google Gemini, Claude, Retell AI, Sarvam AI, Twilio, RAG, Tavily
-**Tools:** Git, GitHub, Vercel, Jetpack Compose, Arduino, MediaPipe, OpenCV
-
-## ⭐ Featured projects
-
-| Project | What it is |
-| --- | --- |
-| **TRISHA** | Voice-AI receptionist for real businesses — answers calls and books appointments on Google Calendar (n8n · Twilio · Retell AI). Currently being pitched to a real dental clinic. |
-| **Team Nexis** | Self-healing voice agent for Paytm merchant support (Sarvam AI · n8n · webhooks). |
-| **AI chatbot builder** | No-code AI chatbot builder platform (LLM · RAG · Next.js · Node.js). |
-| [**SignSpeak**](https://github.com/prajwal896/SignSpeak_final) | Offline AI communication assistant for non-verbal hospital patients — webcam gesture recognition that speaks the meaning aloud (Python · MediaPipe · scikit-learn). |
-| [**Safety Walk**](https://github.com/prajwal896/safety-walk-app) | Flutter women's-safety SOS app — shake or press volume 2–3× to auto-call your emergency contact and share live GPS (Flutter · Dart). |
-| [**iNSIGHTS AI**](https://github.com/prajwal896/Insights-ai-data-axel-hackathon) | Full-stack AI research copilot — researches topics, summarizes findings and generates insights in real time (Next.js · Gemini · Tavily). |
-| [**FlytBase Workspace**](https://github.com/prajwal896/flybase-hackathon) | RAG workspace for Solutions Engineers — query customer data and live docs with grounded, evidence-first answers (Node.js · MongoDB Atlas Vector Search · Gemini). |
-
-## 🏆 Achievements
-
-- 🥈 2nd Prize — Indira University Tradethon Competition
-
-## 🤝 Let's connect
-
-- 💼 LinkedIn: [linkedin.com/in/prajwaladaki](https://www.linkedin.com/in/prajwaladaki)
-- 📸 Instagram: [instagram.com/prxwlll](https://www.instagram.com/prxwlll)
-- 📧 Email: prajwaladaki999@gmail.com
+</div>
 
 ---
 
-⚡ *Currently: building Genesis — pitching TRISHA to real clinics and shipping voice AI that works in the real world.*
+## What teams can evaluate quickly
+
+| Area | What I bring | Where to see it |
+| --- | --- | --- |
+| **Voice AI** | AI receptionists and support agents that talk to real customers | **Trisha** and the Genesis work below |
+| **Full-stack development** | MERN / Next.js products, dashboards, and APIs, shipped end to end | [SignSpeak](https://github.com/prajwal896/SignSpeak_final), [iNSIGHTS AI](https://github.com/prajwal896/Insights-ai-data-axel-hackathon) |
+| **AI automation** | n8n workflows, webhooks, LLM pipelines, and RAG systems | [Greedy RAG Agent](https://github.com/prajwal896/greedy-rag-agent) |
+| **Client delivery** | Live websites and products built for real businesses | [Live client work](#live-client-work) |
+| **Consistency** | Regular building, experimenting, and shipping in public | [Consistency signal](#consistency-signal) |
+
+## Proof at a glance
+
+<div align="center">
+
+![Prajwal Adaki's GitHub stats](https://github-readme-stats.vercel.app/api?username=prajwal896&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prajwal896&layout=compact&theme=github_dark&hide_border=true)
+
+</div>
+
+## Selected work
+
+- **[SignSpeak](https://github.com/prajwal896/SignSpeak_final)** — Offline AI communication assistant built as assistive technology.
+- **[iNSIGHTS AI](https://github.com/prajwal896/Insights-ai-data-axel-hackathon)** — Full-stack AI research and data product built for a hackathon.
+- **[Greedy RAG Agent](https://github.com/prajwal896/greedy-rag-agent)** — Retrieval-augmented generation agent for answering questions from source material.
+- **Trisha** — Voice-AI receptionist for real businesses: answers calls and books appointments on Google Calendar.
+
+## Live client work
+
+- [bodykraftfuturefit.com](https://bodykraftfuturefit.com)
+- [firstchair.app](https://firstchair.app)
+- [mayhemwheels.com](https://mayhemwheels.com)
+- [namawell.com/en-in](https://namawell.com/en-in)
+- [prajwal896.github.io/propnest](https://prajwal896.github.io/propnest)
+
+## Technical toolkit
+
+- **Languages:** TypeScript, JavaScript, Python, Java, Kotlin, Dart, HTML, CSS
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, Flutter
+- **Backend:** Node.js, Express, MongoDB, Supabase
+- **AI & automation:** n8n, OpenAI, Google Gemini, Claude, Retell AI, Sarvam AI, Twilio, RAG, Tavily
+- **Tools:** Git, GitHub, Vercel, Jetpack Compose, Arduino, MediaPipe, OpenCV
+
+## Consistency signal
+
+<div align="center">
+
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=prajwal896&theme=github-compact&hide_border=true&area=true)
+
+![GitHub streak](https://streak-stats.demolab.com?user=prajwal896&theme=github-dark-blue&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's talk about the next build
+
+[GitHub](https://github.com/prajwal896) · [LinkedIn](https://www.linkedin.com/in/prajwaladaki) · [Genesis on LinkedIn](https://www.linkedin.com/company/genisis-digital/) · [Instagram](https://www.instagram.com/prxwlll)
+
+</div>
