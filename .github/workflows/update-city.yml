@@ -22,9 +22,12 @@ jobs:
       - run: python generate_population.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: python generate_landmarks.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add city.svg population.svg
-          git diff --cached --quiet || git commit -m "Update contribution city and population"
+          git add city.svg population.svg landmarks.svg
+          git diff --cached --quiet || git commit -m "Update contribution city, population and landmarks"
           git push
