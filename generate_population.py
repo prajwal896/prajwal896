@@ -6,7 +6,6 @@ import os
 import re
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
 
 USERNAME = "prajwal896"
 SVG_PATH = "population.svg"
@@ -55,11 +54,13 @@ def graphql(query, variables):
     return result["data"]
 
 
-def fetch_total_contributions(created_at):
+def fetch_total_contributions():
+    # Same definition as generate_city.py: contributionsCollection with no
+    # from/to arguments, i.e. the default last-year window.
     query = """
-    query($login: String!, $from: DateTime!, $to: DateTime!) {
+    query($login: String!) {
       user(login: $login) {
-        contributionsCollection(from: $from, to: $to) {
+        contributionsCollection {
           contributionCalendar {
             totalContributions
           }
@@ -67,28 +68,14 @@ def fetch_total_contributions(created_at):
       }
     }
     """
-    now = datetime.now(timezone.utc)
-    first_year = int(created_at[:4])
-    total = 0
-    for year in range(first_year, now.year + 1):
-        end = (
-            now.strftime("%Y-%m-%dT%H:%M:%SZ")
-            if year == now.year
-            else f"{year}-12-31T23:59:59Z"
-        )
-        data = graphql(
-            query,
-            {"login": USERNAME, "from": f"{year}-01-01T00:00:00Z", "to": end},
-        )
-        collection = data["user"]["contributionsCollection"]
-        total += collection["contributionCalendar"]["totalContributions"]
-    return total
+    data = graphql(query, {"login": USERNAME})
+    collection = data["user"]["contributionsCollection"]
+    return collection["contributionCalendar"]["totalContributions"]
 
 
 def find_number(svg, label):
     """Return the regex match for the number that follows a label, or None
     if the label does not exist. Raise if the layout is not as expected."""
-    # Blank out comments without shifting character positions.
     searchable = re.sub(
         r"<!--.*?-->",
         lambda m: " " * len(m.group(0)),
@@ -144,7 +131,7 @@ def main():
     contributions = None
     if TOKEN:
         try:
-            contributions = fetch_total_contributions(user["created_at"])
+            contributions = fetch_total_contributions()
             if contributions == 0:
                 print("::warning::GraphQL returned 0 contributions, ignoring it")
                 contributions = None
