@@ -7,11 +7,11 @@
 <rect x="64" y="194" width="207" height="5" rx="2.5" fill="#134e4a"/>
 <rect x="64" y="194" width="8" height="5" rx="2.5" fill="#2dd4bf"><animate attributeName="width" from="0" to="8" dur="1.6s" fill="freeze"/></rect><rect x="325" y="86" width="255" height="130" rx="16" fill="#020807" fill-opacity=".5" stroke="#14532d"/>
 <text x="349" y="124" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#94a3b8" text-anchor="start" letter-spacing="2">CONTRIBUTIONS</text>
-<text x="349" y="176" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#a78bfa" text-anchor="start" letter-spacing="-1">352</text>
+<text x="349" y="176" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#a78bfa" text-anchor="start" letter-spacing="-1">397</text>
 <rect x="349" y="194" width="207" height="5" rx="2.5" fill="#134e4a"/>
 <rect x="349" y="194" width="210" height="5" rx="2.5" fill="#a78bfa"><animate attributeName="width" from="0" to="210" dur="1.6s" fill="freeze"/></rect><rect x="610" y="86" width="255" height="130" rx="16" fill="#020807" fill-opacity=".5" stroke="#14532d"/>
 <text x="634" y="124" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#94a3b8" text-anchor="start" letter-spacing="2">REPOS</text>
-<text x="634" y="176" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#60a5fa" text-anchor="start" letter-spacing="-1">38</text>
+<text x="634" y="176" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#60a5fa" text-anchor="start" letter-spacing="-1">40</text>
 <rect x="634" y="194" width="207" height="5" rx="2.5" fill="#134e4a"/>
 <rect x="634" y="194" width="70" height="5" rx="2.5" fill="#60a5fa"><animate attributeName="width" from="0" to="70" dur="1.6s" fill="freeze"/></rect><rect x="895" y="86" width="255" height="130" rx="16" fill="#020807" fill-opacity=".5" stroke="#14532d"/>
 <text x="919" y="124" font-family="Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#94a3b8" text-anchor="start" letter-spacing="2">FOLLOWERS</text>
